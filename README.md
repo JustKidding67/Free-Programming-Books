@@ -8,6 +8,8 @@
 
 ---
 
+🌐 [*Visit the main landing page*](https://github.io)
+
 free-programming-books 📚 free-ebooks 📖 cheatsheets 📝 online-courses 🎓 computer-science 🧠 coding-languages 💻 self-taught 🚀 open-knowledge 🌍 lifelong-learning 🌱
 
 Start with the meta lists and MOOCs if you want the big picture. Browse **Books** by subject, grab a **Cheatsheet** when you need a quick refresher, or jump to **Books by Programming Language** to go deep on one. Everything listed is meant to be free to read, though some titles ask for an email or account.
