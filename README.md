@@ -6,6 +6,8 @@
 
 > **"Do what you can, with what you have, where you are."** — *Theodore Roosevelt*
 
+---
+
 free-programming-books 📚 free-ebooks 📖 cheatsheets 📝 online-courses 🎓 computer-science 🧠 coding-languages 💻 self-taught 🚀 open-knowledge 🌍 lifelong-learning 🌱
 
 Start with the meta lists and MOOCs if you want the big picture. Browse **Books** by subject, grab a **Cheatsheet** when you need a quick refresher, or jump to **Books by Programming Language** to go deep on one. Everything listed is meant to be free to read, though some titles ask for an email or account.
@@ -14,99 +16,31 @@ Start with the meta lists and MOOCs if you want the big picture. Browse **Books*
 
 ## 📑 Table of Contents
 
-### 🚀 Start Here
-- [Meta Lists](#b-0-meta-lists)
-- [MOOC](#s-0-mooc)
+**🚀 Start Here:** [Meta Lists](#b-0-meta-lists) · [MOOC](#s-0-mooc)
 
-## 📖 Books by Subject
+**📌 More:** [Credits](#-credits) · [Contributing](#-contributing) · [License](#-license)
 
-### 🧠 CS Foundations
-- [Algorithms & Data Structures](#b-algorithms-data-structures)
-- [Cellular Automata](#b-cellular-automata)
-- [Compiler Design](#b-compiler-design)
-- [Computer Organization and Architecture](#b-computer-organization-and-architecture)
-- [Computer Science](#b-computer-science)
-- [Information Retrieval](#b-information-retrieval)
-- [Partial Evaluation](#b-partial-evaluation)
-- [Quantum Computing](#b-quantum-computing)
-- [Theoretical Computer Science](#b-theoretical-computer-science)
+### 📖 Books by Subject
 
-### ➗ Mathematics
-- [Algebra](#b-mathematics-algebra)
-- [Calculus](#b-mathematics-calculus)
-- [Mathematics](#b-mathematics)
-- [Mathematics For Computer Science](#b-mathematics-mathematics-for-computer-science)
+**🧠 CS Foundations:** [Algorithms & Data Structures](#b-algorithms-data-structures) · [Cellular Automata](#b-cellular-automata) · [Compiler Design](#b-compiler-design) · [Computer Organization and Architecture](#b-computer-organization-and-architecture) · [Computer Science](#b-computer-science) · [Information Retrieval](#b-information-retrieval) · [Partial Evaluation](#b-partial-evaluation) · [Quantum Computing](#b-quantum-computing) · [Theoretical Computer Science](#b-theoretical-computer-science)
 
-### 💻 Programming & Design
-- [Competitive Programming](#b-competitive-programming)
-- [Object Oriented Programming](#b-object-oriented-programming)
-- [Programming](#b-programming)
-- [Programming Paradigms](#b-programming-paradigms)
-- [Regular Expressions](#b-regular-expressions)
-- [Software Architecture](#b-software-architecture)
+**➗ Mathematics:** [Algebra](#b-mathematics-algebra) · [Calculus](#b-mathematics-calculus) · [Mathematics](#b-mathematics) · [Mathematics For Computer Science](#b-mathematics-mathematics-for-computer-science)
 
-### 🤖 AI & Data
-- [Artificial Intelligence](#b-artificial-intelligence)
-- [Computer Vision](#b-computer-vision)
-- [Data Science](#b-data-science)
-- [Database](#b-database)
-- [Machine Learning](#b-machine-learning)
-- [Prompt Engineering](#b-prompt-engineering)
-- [Search Engines](#b-search-engines)
+**💻 Programming & Design:** [Competitive Programming](#b-competitive-programming) · [Object Oriented Programming](#b-object-oriented-programming) · [Programming](#b-programming) · [Programming Paradigms](#b-programming-paradigms) · [Regular Expressions](#b-regular-expressions) · [Software Architecture](#b-software-architecture)
 
-### ⚙️ Systems & Infrastructure
-- [Blockchain](#b-blockchain)
-- [Cloud Computing](#b-cloud-computing)
-- [Containers](#b-containers)
-- [Embedded Systems](#b-embedded-systems)
-- [Networking](#b-networking)
-- [Operating Systems](#b-operating-systems)
-- [Parallel Programming](#b-parallel-programming)
+**🤖 AI & Data:** [Artificial Intelligence](#b-artificial-intelligence) · [Computer Vision](#b-computer-vision) · [Data Science](#b-data-science) · [Database](#b-database) · [Machine Learning](#b-machine-learning) · [Prompt Engineering](#b-prompt-engineering) · [Search Engines](#b-search-engines)
 
-### 🎮 Web, Graphics & Games
-- [Game Development](#b-game-development)
-- [Graphical User Interfaces](#b-graphical-user-interfaces)
-- [Graphics Programming](#b-graphics-programming)
-- [Web Performance](#b-web-performance)
-- [Web Services](#b-web-services)
+**⚙️ Systems & Infrastructure:** [Blockchain](#b-blockchain) · [Cloud Computing](#b-cloud-computing) · [Containers](#b-containers) · [Embedded Systems](#b-embedded-systems) · [Networking](#b-networking) · [Operating Systems](#b-operating-systems) · [Parallel Programming](#b-parallel-programming)
 
-### 🔐 Security
-- [Reverse Engineering](#b-reverse-engineering)
-- [Security & Privacy](#b-security-privacy)
+**🎮 Web, Graphics & Games:** [Game Development](#b-game-development) · [Graphical User Interfaces](#b-graphical-user-interfaces) · [Graphics Programming](#b-graphics-programming) · [Web Performance](#b-web-performance) · [Web Services](#b-web-services)
 
-### 🧰 Tools & Workflow
-- [IDE and editors](#b-ide-and-editors)
-- [Version Control Systems](#b-version-control-systems)
-- [Workflow](#b-workflow)
+**🔐 Security:** [Reverse Engineering](#b-reverse-engineering) · [Security & Privacy](#b-security-privacy)
 
-### 🌱 Career & Community
-- [Licensing](#b-licensing)
-- [Misc](#b-misc)
-- [Open Source Ecosystem](#b-open-source-ecosystem)
-- [Professional Development](#b-professional-development)
-- [Standards](#b-standards)
+**🧰 Tools & Workflow:** [IDE and Editors](#b-ide-and-editors) · [Version Control Systems](#b-version-control-systems) · [Workflow](#b-workflow)
 
-## 📝 Cheatsheets
+**🌱 Career & Community:** [Licensing](#b-licensing) · [Misc](#b-misc) · [Open Source Ecosystem](#b-open-source-ecosystem) · [Professional Development](#b-professional-development) · [Standards](#b-standards)
 
-### Languages
-[APL](#c-apl) · [C](#c-c) · [C#](#c-csharp) · [C++](#c-cpp) · [Clojure](#c-clojure) · [Dart](#c-dart) · [Go](#c-go) · [Java](#c-java) · [JavaScript](#c-javascript) ([jQuery](#c-javascript-jquery), [Nest.js](#c-javascript-nestdotjs), [Next.js](#c-javascript-nextdotjs), [Node.js](#c-javascript-nodedotjs), [Nuxt.js](#c-javascript-nuxtdotjs), [React.js](#c-javascript-reactdotjs), [Vue.js](#c-javascript-vuedotjs)) · [Kotlin](#c-kotlin) · [Perl](#c-perl) · [PHP](#c-php) · [Powershell](#c-powershell) · [Python](#c-python) ([Django](#c-python-django), [FastAPI](#c-python-fastapi), [Flask](#c-python-flask), [Jupyter](#c-python-jupyter), [Matplotlib](#c-python-matplotlib), [Numpy Pandas](#c-python-numpy-pandas), [PySpark](#c-python-pyspark), [PyTorch](#c-python-pytorch)) · [R](#c-r) · [Ruby](#c-ruby) · [Rust](#c-rust) · [Scala](#c-scala) · [Shell Scripting](#c-shell-scripting) · [Solidity](#c-solidity) · [TypeScript](#c-typescript) · [VBA](#c-vba)
-
-### Web
-[Angular](#c-angular) · [HTML and CSS](#c-html-and-css) · [SpringBoot](#c-springboot) · [UI/UX](#c-ui-ux) · [Webpack](#c-webpack)
-
-### AI & Data
-[Artificial Intelligence](#c-artificial-intelligence) · [Conda](#c-conda) · [Data Science](#c-data-science) · [Machine Learning](#c-machine-learning) · [MATLAB](#c-matlab) · [Octave](#c-octave) · [TensorFlow](#c-tensorflow)
-
-### Databases
-[MongoDB](#c-mongodb) · [SQL](#c-sql)
-
-### DevOps & Tools
-[Devops](#c-devops) · [Ansible](#c-ansible) · [Bench](#c-bench) · [Chef](#c-chef) · [Docker](#c-docker) · [Jenkins](#c-jenkins) · [Kubernetes](#c-kubernetes) · [Puppet](#c-puppet) · [Git](#c-git) · [IDE and editors](#c-ide-and-editors) · [Terraform](#c-terraform)
-
-### More Topics
-[Blockchain](#c-blockchain) · [Data Structures and Algorithms](#c-data-structures-and-algorithms) · [Graphs](#c-graphs) ([GraphQL](#c-graphs-graphql), [Gremlin](#c-graphs-gremlin)) · [Information Security](#c-information-security) · [Language Translations](#c-language-translations) · [LaTeX](#c-latex) · [Markdown](#c-markdown) · [Raspberry Pi](#c-raspberry-pi) · [Unit testing](#c-unit-testing)
-
-## 💻 Books by Programming Language
+### 💻 Books by Programming Language
 
 - **A:** [ABAP](#l-abap) · [Ada](#l-ada) · [Agda](#l-agda) · [Alef](#l-alef) · [Android](#l-android) · [APL](#l-apl) · [App Inventor](#l-app-inventor) · [Arduino](#l-arduino) · [ASP.NET](#l-aspdotnet) · [ASP.NET Core](#l-aspdotnet-core) ([Blazor](#l-aspdotnet-core-blazor)) · [Assembly Language](#l-assembly-language) ([Non-X86](#l-assembly-language-non-x86)) · [AutoHotkey](#l-autohotkey) · [AutoIt](#l-autoit) · [Autotools](#l-autotools) · [Awk](#l-awk)
 - **B:** [Bash](#l-bash) · [Basic](#l-basic) · [BeanShell](#l-beanshell) · [BETA](#l-beta)
@@ -123,17 +57,31 @@ Start with the meta lists and MOOCs if you want the big picture. Browse **Books*
 - **M:** [Make](#l-make) · [Markdown](#l-markdown) · [Mathematica](#l-mathematica) · [MATLAB](#l-matlab) · [Maven](#l-maven) · [Mercury](#l-mercury) · [Modelica](#l-modelica) · [MongoDB](#l-mongodb) · [MySQL](#l-mysql)
 - **N:** [.NET Core](#l-dotnet-core) · [.NET Framework](#l-dotnet-framework) · [NewSQL](#l-newsql) · [Nim](#l-nim) · [NoSQL](#l-nosql)
 - **O:** [Oberon](#l-oberon) · [Objective-C](#l-objective-c) · [OCaml](#l-ocaml) · [Octave](#l-octave) · [Odin](#l-odin) · [OpenMP](#l-openmp) · [OpenResty](#l-openresty) · [OpenSCAD](#l-openscad)
-- **P:** [Pascal](#l-pascal) · [Perl](#l-perl) · [PHP](#l-php) ([CakePHP](#l-php-cakephp), [CodeIgniter](#l-php-codeigniter), [Drupal](#l-php-drupal), [Laravel](#l-php-laravel), [Symfony](#l-php-symfony), [Yii](#l-php-yii), [Zend](#l-php-zend)) · [PostgreSQL](#l-postgresql) · [PowerShell](#l-powershell) · [Processing](#l-processing) · [Prolog](#l-prolog) ([Constraint Logic Programming (extended Prolog)](#l-prolog-constraint-logic-programming-extended-prolog)) · [PureScript](#l-purescript) · [Python](#l-python) ([Django](#l-python-django), [FastAPI](#l-python-fastapi), [Flask](#l-python-flask), [Kivy](#l-python-kivy), [NumPY](#l-python-numpy), [Pandas](#l-python-pandas), [PyOpenCl](#l-python-pyopencl), [Pyramid](#l-python-pyramid), [Tornado](#l-python-tornado))
+- **P:** [Pascal](#l-pascal) · [Perl](#l-perl) · [PHP](#l-php) ([CakePHP](#l-php-cakephp), [CodeIgniter](#l-php-codeigniter), [Drupal](#l-php-drupal), [Laravel](#l-php-laravel), [Symfony](#l-php-symfony), [Yii](#l-php-yii), [Zend](#l-php-zend)) · [PostgreSQL](#l-postgresql) · [PowerShell](#l-powershell) · [Processing](#l-processing) · [Prolog](#l-prolog) ([Constraint Logic Programming](#l-prolog-constraint-logic-programming-extended-prolog)) · [PureScript](#l-purescript) · [Python](#l-python) ([Django](#l-python-django), [FastAPI](#l-python-fastapi), [Flask](#l-python-flask), [Kivy](#l-python-kivy), [NumPy](#l-python-numpy), [Pandas](#l-python-pandas), [PyOpenCL](#l-python-pyopencl), [Pyramid](#l-python-pyramid), [Tornado](#l-python-tornado))
 - **Q:** [Q#](#l-qsharp) · [QML](#l-qml)
-- **R:** [R](#l-r) · [Racket](#l-racket) · [Raku](#l-raku) · [Raspberry Pi](#l-raspberry-pi) · [REBOL](#l-rebol) · [Ruby](#l-ruby) ([RSpec](#l-ruby-rspec), [Ruby on Rails](#l-ruby-ruby-on-rails), [Sinatra](#l-ruby-sinatra)) · [Rocq Prover](#l-rocq-prover) · [Rust](#l-rust)
+- **R:** [R](#l-r) · [Racket](#l-racket) · [Raku](#l-raku) · [Raspberry Pi](#l-raspberry-pi) · [REBOL](#l-rebol) · [Rocq Prover](#l-rocq-prover) · [Ruby](#l-ruby) ([RSpec](#l-ruby-rspec), [Ruby on Rails](#l-ruby-ruby-on-rails), [Sinatra](#l-ruby-sinatra)) · [Rust](#l-rust)
 - **S:** [Sage](#l-sage) · [Scala](#l-scala) ([Lift](#l-scala-lift), [Play Scala](#l-scala-play-scala)) · [Scheme](#l-scheme) · [Scilab](#l-scilab) · [Scratch](#l-scratch) · [Sed](#l-sed) · [Self](#l-self) · [Smalltalk](#l-smalltalk) · [Snap](#l-snap) · [Solidity](#l-solidity) · [Spark](#l-spark) · [Splunk](#l-splunk) · [SQL (implementation agnostic)](#l-sql-implementation-agnostic) · [SQL Server](#l-sql-server) · [Standard ML](#l-standard-ml) · [Swift](#l-swift) ([Vapor](#l-swift-vapor))
-- **T:** [TrueOS](#l-trueos) · [Tcl](#l-tcl) · [TEI](#l-tei) · [Teradata](#l-teradata) · [Tizen](#l-tizen) · [TLA](#l-tla) · [TypeScript](#l-typescript) ([Angular](#l-typescript-angular), [Deno](#l-typescript-deno))
+- **T:** [Tcl](#l-tcl) · [TEI](#l-tei) · [Teradata](#l-teradata) · [Tizen](#l-tizen) · [TLA](#l-tla) · [TrueOS](#l-trueos) · [TypeScript](#l-typescript) ([Angular](#l-typescript-angular), [Deno](#l-typescript-deno))
 - **U:** [Unix](#l-unix)
-- **V:** [V](#l-v) · [Verilog](#l-verilog) · [VHDL](#l-vhdl) · [Visual Basic](#l-visual-basic) · [Visual Prolog](#l-visual-prolog) ([Vulkan](#l-visual-prolog-vulkan))
+- **V:** [V](#l-v) · [Verilog](#l-verilog) · [VHDL](#l-vhdl) · [Visual Basic](#l-visual-basic) · [Visual Prolog](#l-visual-prolog) · [Vulkan](#l-visual-prolog-vulkan)
 - **W:** [Web Services](#l-web-services) · [Windows 8](#l-windows-8) · [Windows Phone](#l-windows-phone) · [Workflow](#l-workflow)
 - **X:** [xBase (dBase / Clipper / Harbour)](#l-xbase-dbase-clipper-harbour)
 - **Y:** [YAML](#l-yaml)
 - **Z:** [Zig](#l-zig)
+
+### 📝 Cheatsheets
+
+**Languages:** [APL](#c-apl) · [C](#c-c) · [C#](#c-csharp) · [C++](#c-cpp) · [Clojure](#c-clojure) · [Dart](#c-dart) · [Go](#c-go) · [Java](#c-java) · [JavaScript](#c-javascript) ([jQuery](#c-javascript-jquery), [Nest.js](#c-javascript-nestdotjs), [Next.js](#c-javascript-nextdotjs), [Node.js](#c-javascript-nodedotjs), [Nuxt.js](#c-javascript-nuxtdotjs), [React.js](#c-javascript-reactdotjs), [Vue.js](#c-javascript-vuedotjs)) · [Kotlin](#c-kotlin) · [Perl](#c-perl) · [PHP](#c-php) · [Powershell](#c-powershell) · [Python](#c-python) ([Django](#c-python-django), [FastAPI](#c-python-fastapi), [Flask](#c-python-flask), [Jupyter](#c-python-jupyter), [Matplotlib](#c-python-matplotlib), [NumPy Pandas](#c-python-numpy-pandas), [PySpark](#c-python-pyspark), [PyTorch](#c-python-pytorch)) · [R](#c-r) · [Ruby](#c-ruby) · [Rust](#c-rust) · [Scala](#c-scala) · [Shell Scripting](#c-shell-scripting) · [Solidity](#c-solidity) · [TypeScript](#c-typescript) · [VBA](#c-vba)
+
+**Web:** [Angular](#c-angular) · [HTML and CSS](#c-html-and-css) · [SpringBoot](#c-springboot) · [UI/UX](#c-ui-ux) · [Webpack](#c-webpack)
+
+**AI & Data:** [Artificial Intelligence](#c-artificial-intelligence) · [Conda](#c-conda) · [Data Science](#c-data-science) · [Machine Learning](#c-machine-learning) · [MATLAB](#c-matlab) · [Octave](#c-octave) · [TensorFlow](#c-tensorflow)
+
+**Databases:** [MongoDB](#c-mongodb) · [SQL](#c-sql)
+
+**DevOps & Tools:** [DevOps](#c-devops) · [Ansible](#c-ansible) · [Bench CLI](#c-bench) · [Chef](#c-chef) · [Docker](#c-docker) · [Jenkins](#c-jenkins) · [Kubernetes](#c-kubernetes) · [Puppet](#c-puppet) · [Git](#c-git) · [IDE and Editors](#c-ide-and-editors) · [Terraform](#c-terraform)
+
+**More Topics:** [Blockchain](#c-blockchain) · [Data Structures and Algorithms](#c-data-structures-and-algorithms) · [Graphs](#c-graphs) ([GraphQL](#c-graphs-graphql), [Gremlin](#c-graphs-gremlin)) · [Information Security](#c-information-security) · [Language Translations](#c-language-translations) · [LaTeX](#c-latex) · [Markdown](#c-markdown) · [Raspberry Pi](#c-raspberry-pi) · [Unit Testing](#c-unit-testing)
 
 ---
 
@@ -5270,3 +5218,5 @@ Pull requests are warmly welcome, whether you’re adding a great free book, fix
 ## 📄 License
 
 This project is licensed under [MIT](LICENSE). Book lists adapted from the original remain under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+---
