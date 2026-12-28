@@ -8,7 +8,7 @@
 
 ---
 
-🌐 [*Visit the main landing page*](https://github.io)
+🌐 *[Visit the main landing page](https://raw.githack.com/JustKidding67/Free-Programming-Books/main/index.html)*
 
 free-programming-books 📚 free-ebooks 📖 cheatsheets 📝 online-courses 🎓 computer-science 🧠 coding-languages 💻 self-taught 🚀 open-knowledge 🌍 lifelong-learning 🌱
 
