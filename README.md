@@ -18,7 +18,7 @@ Start with the meta lists and MOOCs if you want the big picture. Browse **Books*
 - [Meta Lists](#b-0-meta-lists)
 - [MOOC](#s-0-mooc)
 
-## 📖 Books
+## 📖 Books by Subject
 
 ### 🧠 CS Foundations
 - [Algorithms & Data Structures](#b-algorithms-data-structures)
